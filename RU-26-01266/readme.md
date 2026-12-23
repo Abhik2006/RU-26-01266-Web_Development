@@ -132,7 +132,7 @@
     <main class="page-wrapper">
         <article class="student-card">
             <div class="avatar-box">
-                <img src="https://via.placeholder.com/140x140.png?text=Abhik" alt="Student Photograph">
+                <img src="photo.jpg" alt="Student Photograph">
             </div>
             <div class="info-box">
                 <span class="badge">Roll No: RU-26-01266</span>

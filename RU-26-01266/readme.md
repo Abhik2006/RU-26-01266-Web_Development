@@ -3,7 +3,6 @@
 **Student Name:** Abhik Sarangi  
 **Roll Number:** RU-26-01266  
 **GitHub Profile:** [github.com/Abhik2006](https://github.com/Abhik2006)  
-**Live Portfolio (Unit 5):** [https://abhik2006.github.io/RU-26-01266/Unit-5/]()
 
 **University:** Rungta International Skills University, Bhilai  
 **School:** School of Computer Science and Engineering AI & ML 

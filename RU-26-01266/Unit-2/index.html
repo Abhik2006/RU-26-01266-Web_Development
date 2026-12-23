@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechFest 2026 - Online Event Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>TechFest 2026 – Annual College Event</h1>
+    <p>
+        Join us at the School of Computer Science and Engineering for an exciting day of 
+        coding challenges, web design hackathons, and technical quizzes. Fill out the form 
+        below to confirm your participation.
+    </p>
+    <hr>
+
+    <form action="#" method="post">
+        <p>
+            <label for="fullname"><strong>Participant Name:</strong></label><br>
+            <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
+        </p>
+
+        <p>
+            <label for="email"><strong>Email Address:</strong></label><br>
+            <input type="email" id="email" name="email" placeholder="example@domain.com" required>
+        </p>
+
+        <p>
+            <label for="phone"><strong>Phone Number:</strong></label><br>
+            <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit mobile number" required>
+        </p>
+
+        <p>
+            <label for="dob"><strong>Date of Birth:</strong></label><br>
+            <input type="date" id="dob" name="dob" required>
+        </p>
+
+        <p>
+            <label for="category"><strong>Select Event Category:</strong></label><br>
+            <select id="category" name="category" required>
+                <option value="">-- Choose an Event --</option>
+                <option value="web-design">Debugging Marathon</option>
+                <option value="coding">AWS Club</option>
+                <option value="quiz">Ted-X</option>
+                <option value="hackathon">SIH-Hackathon</option>
+            </select>
+        </p>
+
+        <p>
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">I agree to the event rules, terms, and conditions.</label>
+        </p>
+
+        <p>
+            <button type="submit">Submit Registration</button>
+            <button type="reset">Reset Form</button>
+        </p>
+    </form>
+</body>
+</html>

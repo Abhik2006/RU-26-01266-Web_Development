@@ -1,0 +1,176 @@
+/* General Reset & Base Styling */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+    color: #1e293b;
+    min-height: 100vh;
+    padding: 40px 20px;
+    line-height: 1.6;
+}
+
+/* Main Heading & Intro Text */
+h1 {
+    text-align: center;
+    color: #f8fafc;
+    font-size: 2.2rem;
+    margin-bottom: 12px;
+    letter-spacing: 0.5px;
+}
+
+body > p {
+    max-width: 600px;
+    margin: 0 auto 24px auto;
+    text-align: center;
+    color: #cbd5e1;
+    font-size: 1rem;
+}
+
+hr {
+    max-width: 600px;
+    margin: 0 auto 30px auto;
+    border: none;
+    height: 2px;
+    background: linear-gradient(to right, transparent, #38bdf8, transparent);
+}
+
+/* Form Card Container */
+form {
+    max-width: 550px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    padding: 35px 40px;
+    border-radius: 12px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Form Field Spacing */
+form p {
+    margin-bottom: 20px;
+}
+
+form p:last-child {
+    margin-bottom: 0;
+    display: flex;
+    gap: 12px;
+    margin-top: 28px;
+}
+
+/* Labels */
+label {
+    display: inline-block;
+    margin-bottom: 6px;
+    color: #334155;
+    font-size: 0.95rem;
+}
+
+/* Text, Email, Tel, Date Inputs & Select Dropdown */
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+input[type="date"],
+select {
+    width: 100%;
+    padding: 12px 14px;
+    border: 1.5px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 0.95rem;
+    color: #0f172a;
+    background-color: #f8fafc;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+/* Focus State */
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="tel"]:focus,
+input[type="date"]:focus,
+select:focus {
+    outline: none;
+    border-color: #0284c7;
+    background-color: #ffffff;
+    box-shadow: 0 0 0 3px rgba(2, 132, 199, 0.15);
+}
+
+/* Checkbox Styling */
+input[type="checkbox"] {
+    width: 16px;
+    height: 16px;
+    margin-right: 8px;
+    vertical-align: middle;
+    accent-color: #0284c7;
+    cursor: pointer;
+}
+
+label[for="terms"] {
+    display: inline;
+    font-size: 0.9rem;
+    color: #475569;
+    cursor: pointer;
+}
+
+/* Buttons */
+button {
+    flex: 1;
+    padding: 13px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: transform 0.15s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+button[type="submit"] {
+    background-color: #0284c7;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(2, 132, 199, 0.3);
+}
+
+button[type="submit"]:hover {
+    background-color: #0369a1;
+    transform: translateY(-1px);
+}
+
+button[type="reset"] {
+    background-color: #e2e8f0;
+    color: #334155;
+}
+
+button[type="reset"]:hover {
+    background-color: #cbd5e1;
+    transform: translateY(-1px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+/* Responsive Adjustments for Mobile */
+@media (max-width: 600px) {
+    body {
+        padding: 25px 15px;
+    }
+
+    h1 {
+        font-size: 1.7rem;
+    }
+
+    form {
+        padding: 25px 20px;
+    }
+
+    form p:last-child {
+        flex-direction: column;
+    }
+}
+```[cite: 1]
+
+This gives your registration form a clean dark-slate background with a centered white card, focus highlights on inputs, side-by-side buttons on desktop, and mobile responsiveness—without needing to change any of your existing HTML tags.
+
+Would you like a different color theme (like a light background or a neon cyberpunk tech theme) or CSS for inline validation states?

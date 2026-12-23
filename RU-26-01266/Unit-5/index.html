@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhik Sarangi | Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Accessibility Skip Link for Keyboard Users -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Top Glass Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="brand">Abhik2006<span>.dev</span></a>
+            <nav aria-label="Primary Navigation">
+                <ul class="nav-links">
+                    <li><a href="#about">About Me</a></li>
+                    <li><a href="#education">Education</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- JavaScript Accessibility Toolbar -->
+            <div class="a11y-controls" role="group" aria-label="Accessibility Controls">
+                <button type="button" id="decreaseFont" class="a11y-btn" aria-label="Decrease text size" title="Smaller Text">A-</button>
+                <button type="button" id="increaseFont" class="a11y-btn" aria-label="Increase text size" title="Larger Text">A+</button>
+                <button type="button" id="contrastToggle" class="a11y-btn" aria-pressed="false" aria-label="Toggle high contrast dark theme">Contrast</button>
+            </div>
+        </div>
+    </header>
+
+    <main id="main-content" class="container" tabindex="-1">
+
+        <!-- Hero Section with Photo & Intro -->
+        <section class="hero-card" aria-label="Introduction">
+            <div class="hero-text">
+                <span class="status-pill">● Open to Internships & Tech Projects</span>
+                <h1>Abhik Sarangi</h1>
+                <p class="subtitle">B.Tech Computer Science & Engineering Student</p>
+                <p class="meta">Roll No: <strong>RU-26-01266</strong> &bull; Rungta International Skills University, Bhilai</p>
+                <div class="hero-actions">
+                    <a href="#contact" class="btn-primary">Get in Touch</a>
+                    <a href="#skills" class="btn-secondary">Explore Skills</a>
+                </div>
+            </div>
+
+            <div class="hero-photo">
+                <div class="photo-frame">
+                    <img src="photo.jpg" alt="Abhik Sarangi">
+                </div>
+            </div>
+        </section>
+
+        <!-- Bento Grid for About Me, Education, Skills & Contact -->
+        <div class="bento-grid">
+
+            <!-- About Me Section -->
+            <section id="about" class="card about-card">
+                <span class="section-tag"><i>01 / PROFILE</i></span>
+                <h2><u>About Me</u></h2>
+                <p>
+                    I am an undergraduate Computer Science student at <strong>Rungta International Skills University, Bhilai</strong>, 
+                    focused on building clean, responsive, and user-friendly websites. I enjoy turning ideas into structured 
+                    code using modern web standards and continuously sharpening my programming fundamentals.
+                </p>
+            </section>
+
+            <!-- Skills Section -->
+            <section id="skills" class="card skills-card">
+                <span class="section-tag"><i>02 / TECH STACK</i></span>
+                <h2><u>Skills</u></h2>
+                <div class="skill-tags">
+                    <span class="tag">HTML5</span>
+                    <span class="tag">CSS3</span>
+                    <span class="tag">Flexbox & Grid</span>
+                    <span class="tag">JavaScript</span>
+                    <span class="tag">Python</span>
+                    <span class="tag">Git & GitHub</span>
+                    <span class="tag">Responsive Design</span>
+                </div>
+            </section>
+
+            <!-- Education Section -->
+            <section id="education" class="card education-card">
+                <span class="section-tag"><i>03 / ACADEMICS</i></span>
+                <h2><u>Education</u></h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <span class="year">2026 – Present</span>
+                        <h3>B.Tech in Computer Science & Engineering<br>AI & ML</h3>
+                        <p>Rungta International Skills University, Bhilai</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="year">2025</span>
+                        <h3>Higher Secondary (Class XII)</h3>
+                        <p>JAC Board</p>
+                    </div>
+                    <div class="timeline-item">
+                        <span class="year">2023</span>
+                        <h3>Secondary School (Class X)</h3>
+                        <p>JAC Board</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Section -->
+            <section id="contact" class="card contact-card">
+                <span class="section-tag"><i>04 / CONNECT</i></span>
+                <h2><u>Contact</u></h2>
+                <p class="contact-note">Feel free to reach out for collaborations, web projects, or academic queries.</p>
+                <ul class="contact-list">
+                    <li><strong>Email:</strong> abhiksarangi99@gmail.com</li>
+                    <li><strong>GitHub:</strong> <a href="https://github.com/Abhik2006" target="_blank" rel="noopener noreferrer">github.com/Abhik2006</a></li>
+                    <li><strong>Campus:</strong> Bhilai, Chhattisgarh, India</li>
+                </ul>
+            </section>
+
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Abhik Sarangi (RU-26-01266) &bull; Deployed on GitHub Pages</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
